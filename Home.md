@@ -1,6 +1,6 @@
-# 安卓打包遇到问题
-1、依赖问题：build.gradle配置后点击右上角 sync now
-2、grade4.0配置问题
+# 安卓离线打包遇到问题
+## 1、依赖问题：build.gradle配置后点击右上角 sync now
+## 2、grade4.0配置问题
 build.grade实例代码
 `apply plugin: 'com.android.application'
 
@@ -61,4 +61,10 @@ dependencies {
     implementation 'com.github.bumptech.glide:glide:4.9.0'
     implementation 'com.alibaba:fastjson:1.1.46.android'
 }`
-签名文件路径：F:\as_apk\app\xxx.jks
+## 3签名文件路径：F:\as_apk\app\xxx.jks
+## 4安装apk失败调试方法：
+工具栏-file->settings->搜索sdk：获取路径如（C:\Users\Administrator\AppData\Local\Android\Sdk）;adb 打包后的apk包
+例子
+cd C:\Users\Administrator\AppData\Local\Android\Sdk
+cd cd platform-tools
+adb install F:\as_apk\app\build\outputs\apk\release\app-release.apk
