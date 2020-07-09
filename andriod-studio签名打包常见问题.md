@@ -1,7 +1,7 @@
 # 安卓离线打包遇到问题
 ## 1、依赖问题：build.gradle配置后点击右上角 sync now
 ## 2、grade4.0配置问题
-build.grade实例代码
+build.gradle实例代码
 `apply plugin: 'com.android.application'
 
 android {
