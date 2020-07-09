@@ -61,3 +61,4 @@ dependencies {
     implementation 'com.github.bumptech.glide:glide:4.9.0'
     implementation 'com.alibaba:fastjson:1.1.46.android'
 }`
+签名文件路径：F:\as_apk\app\xxx.jks
