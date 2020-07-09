@@ -61,7 +61,7 @@ dependencies {
     implementation 'com.github.bumptech.glide:glide:4.9.0'
     implementation 'com.alibaba:fastjson:1.1.46.android'
 }`
-## 3签名文件路径：F:\as_apk\app\xxx.jks
+## 3签名文件放置路径：F:\as_apk\app\xxx.jks
 ## 4安装apk失败调试方法：
 工具栏-file->settings->搜索sdk：获取路径如（C:\Users\Administrator\AppData\Local\Android\Sdk）;adb 打包后的apk包
 例子
